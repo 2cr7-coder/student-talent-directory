@@ -8,7 +8,7 @@ The interface is Bootstrap 5 for layout and components, with Tailwind utilities 
 card and the skill tags, and plain JavaScript for validation, live search and the delete
 confirmation. The server is PHP 8 with PDO and prepared statements against MySQL.
 
-![The add-student form](docs/screenshots/04-add-student.png)
+![The dashboard](docs/screenshots/02-dashboard.png)
 
 ## What it does
 
@@ -38,7 +38,7 @@ Then open <http://localhost:8080/login.php> and sign in with the demo account:
 
 | Field | Value |
 | --- | --- |
-| Email | `admin@example.com` |
+| Email | `admin@talentdirectory.test` |
 | Password | `demo1234` |
 
 The database is created and filled from `sql/schema.sql` the first time the container starts.
@@ -66,7 +66,7 @@ php -r "echo password_hash('your-new-password', PASSWORD_DEFAULT);"
 Then, in phpMyAdmin:
 
 ```sql
-UPDATE admins SET password_hash = 'paste-the-hash-here' WHERE email = 'admin@example.com';
+UPDATE admins SET password_hash = 'paste-the-hash-here' WHERE email = 'admin@talentdirectory.test';
 ```
 
 ## Database
@@ -137,10 +137,14 @@ because both frameworks define `.collapse`.
 
 | | |
 |---|---|
-| ![Add student](docs/screenshots/04-add-student.png) | ![Validation](docs/screenshots/05-client-side-validation.png) |
-| **Add student**: skills and clubs ticked from the master lists, validated in the browser and again on the server | **Validation**: the browser blocks the submit and explains each field |
-| ![Student profile](docs/screenshots/03-student-profile.png) | ![Mobile](docs/screenshots/07-mobile-dashboard.png) |
-| **Student profile**: talent, approval state and bio on the Tailwind card | **Mobile (390 px)**: burger menu, stacked cards, no sideways scrolling |
+| ![Sign in](docs/screenshots/01-login.png) | ![Dashboard](docs/screenshots/02-dashboard.png) |
+| **Sign in**: one message for a wrong email and a wrong password | **Dashboard**: stat cards, live search, three filters, a sortable table |
+| ![Student profile](docs/screenshots/03-student-profile.png) | ![Add student](docs/screenshots/04-add-student.png) |
+| **Student profile**: talent, approval state and bio on the Tailwind card | **Add student**: skills and clubs ticked from the master lists |
+| ![Validation](docs/screenshots/05-client-side-validation.png) | ![Delete](docs/screenshots/06-delete-confirmation.png) |
+| **Validation**: the browser blocks the submit and explains each field | **Delete**: POST only, behind a modal that names the student |
+| ![Mobile](docs/screenshots/07-mobile-dashboard.png) | |
+| **Mobile (390 px)**: burger menu, stacked cards, no sideways scrolling | |
 
 ## What it does not do
 

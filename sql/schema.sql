@@ -121,11 +121,11 @@ CREATE TABLE student_clubs (
 --  DEMO DATA
 -- ===========================================================================
 
--- Admin login:  admin@example.com  /  demo1234
+-- Admin login:  admin@talentdirectory.test  /  demo1234
 -- The hash below was produced by password_hash('demo1234', PASSWORD_DEFAULT).
 -- To set your own password run:  php -r "echo password_hash('newpass', PASSWORD_DEFAULT);"
 INSERT INTO admins (full_name, email, password_hash) VALUES
-('Dr. Helen Marsh', 'admin@example.com', '$2y$10$LAxNSBeHQnEmlTjzbnqbduwrK5vWxG7sF2p1l5qlwEQPGyWHajkdO');
+('Dr. Helen Marsh', 'admin@talentdirectory.test', '$2y$10$LAxNSBeHQnEmlTjzbnqbduwrK5vWxG7sF2p1l5qlwEQPGyWHajkdO');
 
 INSERT INTO skills (name, category) VALUES
 ('Music Performance', 'Arts'),
@@ -152,16 +152,16 @@ INSERT INTO clubs (name, description, meeting_day) VALUES
 ('Science Club',   'Experiments, guest speakers and the science fair.',     'Wednesday');
 
 INSERT INTO students (full_name, email, class_name, talent_title, talent_status, gpa, status, bio) VALUES
-('Amira Hassan',  'amira.hassan@example.com',  '11-A', 'Music Performance', 'Approved', 3.80, 'Active',    'Grade 11 student and lead pianist of the school orchestra. Performed at the winter concert two years running.'),
-('Omar Farouk',   'omar.farouk@example.com',   '10-B', 'Football',          'Approved', 3.20, 'Active',    'Centre-back for the under-16 team and captain of the house side. Also helps coach the grade 9 players.'),
-('Layla Mansour', 'layla.mansour@example.com', '12-A', 'Debate',            'Approved', 3.90, 'Active',    'Captain of the debate society and regional runner-up last season. Interested in law after school.'),
-('Youssef Adel',  'youssef.adel@example.com',  '11-C', 'Robotics',          'Pending',  2.70, 'Probation', 'Programmed the gripper arm on the school robot. On an academic support plan this term.'),
-('Nour El-Din',   'nour.eldin@example.com',    '9-A',  'Painting',          'Approved', 3.50, 'Active',    'Works mostly in acrylics. Two pieces selected for the end-of-year exhibition.'),
-('Karim Salem',   'karim.salem@example.com',   '10-A', 'Swimming',          'Approved', 3.10, 'Active',    'Freestyle sprinter on the swim team, personal best 28.4 seconds for 50 m.'),
-('Salma Ibrahim', 'salma.ibrahim@example.com', '12-B', 'Piano',             'Approved', 3.70, 'Active',    'Grade 7 piano and accompanist for the choir. Studies music theory after school.'),
-('Hany Mostafa',  'hany.mostafa@example.com',  '9-C',  'Chess',             'Pending',  2.90, 'Review',    'Plays board one for the junior team. Grades being reviewed with the year head.'),
-('Farida Kamal',  'farida.kamal@example.com',  '12-A', 'Public Speaking',   'Approved', 3.60, 'Active',    'Hosts the school assembly and won the grade 12 speaking prize.'),
-('Ziad Fathy',    'ziad.fathy@example.com',    '10-C', 'Coding',            'Pending',  3.00, 'Active',    'Built the timetable app the student council uses. Learning PHP and MySQL this term.');
+('Amira Hassan',  'amira.hassan@talentdirectory.test',  '11-A', 'Music Performance', 'Approved', 3.80, 'Active',    'Grade 11 student and lead pianist of the school orchestra. Performed at the winter concert two years running.'),
+('Omar Farouk',   'omar.farouk@talentdirectory.test',   '10-B', 'Football',          'Approved', 3.20, 'Active',    'Centre-back for the under-16 team and captain of the house side. Also helps coach the grade 9 players.'),
+('Layla Mansour', 'layla.mansour@talentdirectory.test', '12-A', 'Debate',            'Approved', 3.90, 'Active',    'Captain of the debate society and regional runner-up last season. Interested in law after school.'),
+('Youssef Adel',  'youssef.adel@talentdirectory.test',  '11-C', 'Robotics',          'Pending',  2.70, 'Probation', 'Programmed the gripper arm on the school robot. On an academic support plan this term.'),
+('Nour El-Din',   'nour.eldin@talentdirectory.test',    '9-A',  'Painting',          'Approved', 3.50, 'Active',    'Works mostly in acrylics. Two pieces selected for the end-of-year exhibition.'),
+('Karim Salem',   'karim.salem@talentdirectory.test',   '10-A', 'Swimming',          'Approved', 3.10, 'Active',    'Freestyle sprinter on the swim team, personal best 28.4 seconds for 50 m.'),
+('Salma Ibrahim', 'salma.ibrahim@talentdirectory.test', '12-B', 'Piano',             'Approved', 3.70, 'Active',    'Grade 7 piano and accompanist for the choir. Studies music theory after school.'),
+('Hany Mostafa',  'hany.mostafa@talentdirectory.test',  '9-C',  'Chess',             'Pending',  2.90, 'Review',    'Plays board one for the junior team. Grades being reviewed with the year head.'),
+('Farida Kamal',  'farida.kamal@talentdirectory.test',  '12-A', 'Public Speaking',   'Approved', 3.60, 'Active',    'Hosts the school assembly and won the grade 12 speaking prize.'),
+('Ziad Fathy',    'ziad.fathy@talentdirectory.test',    '10-C', 'Coding',            'Pending',  3.00, 'Active',    'Built the timetable app the student council uses. Learning PHP and MySQL this term.');
 
 -- Skills per student (student_id, skill_id)
 INSERT INTO student_skills (student_id, skill_id) VALUES

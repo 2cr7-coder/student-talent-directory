@@ -24,7 +24,7 @@ if (is_logged_in()) {
 }
 
 $errors = [];
-$email  = 'admin@example.com';   // prefilled for the demo
+$email  = 'admin@talentdirectory.test';   // prefilled for the demo
 $notice = '';
 
 // A flash message can arrive here, e.g. "Please sign in to open the admin area."
@@ -117,7 +117,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="demo-hint mt-4">
                 <strong>Demo account</strong><br>
-                admin@example.com &nbsp;/&nbsp; demo1234
+                admin@talentdirectory.test &nbsp;/&nbsp; demo1234
             </div>
         </div>
     </section>
