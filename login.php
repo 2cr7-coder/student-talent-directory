@@ -24,7 +24,7 @@ if (is_logged_in()) {
 }
 
 $errors = [];
-$email  = 'admin@northbridge.edu';   // prefilled for the demo
+$email  = 'admin@example.com';   // prefilled for the demo
 $notice = '';
 
 // A flash message can arrive here, e.g. "Please sign in to open the admin area."
@@ -53,7 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Admin sign in &middot; Northbridge Talent Directory</title>
+    <title>Admin sign in &middot; Student Talent Directory</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c75b12'/%3E%3Ctext x='16' y='23' font-family='Inter,Arial,sans-serif' font-size='19' font-weight='700' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,14 +78,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <li>Search and filter the whole directory</li>
             </ul>
         </div>
-        <p class="login-brand-foot">Northbridge Academy &middot; Student Talent Directory</p>
+        <p class="login-brand-foot">Student Talent Directory &middot; Admin console</p>
     </section>
 
     <!-- Right panel: the actual login form (Bootstrap form controls) -->
     <section class="login-form-side">
         <div class="login-card">
             <h2 class="h4 mb-1">Admin sign in</h2>
-            <p class="text-muted mb-4">Use your academy administrator account.</p>
+            <p class="text-muted mb-4">Use your administrator account.</p>
 
             <?php foreach ($pendingFlashes as $flash): ?>
                 <div class="alert alert-<?= e($flash['type'] === 'error' ? 'danger' : $flash['type']) ?>" role="alert">
@@ -117,7 +117,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="demo-hint mt-4">
                 <strong>Demo account</strong><br>
-                admin@northbridge.edu &nbsp;/&nbsp; demo1234
+                admin@example.com &nbsp;/&nbsp; demo1234
             </div>
         </div>
     </section>

@@ -40,7 +40,7 @@ function initials(string $name): string
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= e($pageTitle) ?> &middot; Northbridge Talent Directory</title>
+    <title><?= e($pageTitle) ?> &middot; Student Talent Directory</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c75b12'/%3E%3Ctext x='16' y='23' font-family='Inter,Arial,sans-serif' font-size='19' font-weight='700' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,10 +82,10 @@ function initials(string $name): string
 <nav class="navbar navbar-expand-lg navbar-dark app-navbar sticky-top">
     <div class="container-xxl">
         <a class="navbar-brand d-flex align-items-center gap-2" href="index.php">
-            <span class="brand-mark" aria-hidden="true">N</span>
+            <span class="brand-mark" aria-hidden="true">T</span>
             <span class="d-flex flex-column lh-1">
-                <span class="brand-title">Northbridge Academy</span>
-                <small class="brand-sub">Student Talent Directory</small>
+                <span class="brand-title">Student Talent Directory</span>
+                <small class="brand-sub">Admin console</small>
             </span>
         </a>
 

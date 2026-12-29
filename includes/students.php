@@ -149,7 +149,7 @@ function validate_student(array $input, ?int $ignoreId = null): array
     if ($values['email'] === '') {
         $errors['email'] = 'Email is required.';
     } elseif (!filter_var($values['email'], FILTER_VALIDATE_EMAIL) || mb_strlen($values['email']) > 150) {
-        $errors['email'] = 'Enter a valid email address, e.g. name@northbridge.edu.';
+        $errors['email'] = 'Enter a valid email address, e.g. name@example.com.';
     } elseif (email_taken($values['email'], $ignoreId)) {
         $errors['email'] = 'Another student already uses this email.';
     }

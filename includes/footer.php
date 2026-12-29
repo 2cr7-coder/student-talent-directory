@@ -11,7 +11,7 @@
 
 <footer class="app-footer">
     <div class="container-xxl d-flex flex-wrap justify-content-between gap-2 py-3">
-        <span>Northbridge Academy &middot; Student Talent Directory</span>
+        <span>Student Talent Directory &middot; Admin console</span>
         <span>Built with PHP, MySQL, Bootstrap and Tailwind</span>
     </div>
 </footer>
