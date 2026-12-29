@@ -1,7 +1,6 @@
 <?php
 /**
  * @file skills.php
- * @author Ismail Walid
  * @part Manages the master list of skills.
  *
  * skills.php - manage the master list of skills

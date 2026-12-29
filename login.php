@@ -1,7 +1,6 @@
 <?php
 /**
  * @file login.php
- * @author Ismail Walid
  * @part Admin sign-in form and the password check.
  *
  * login.php
@@ -25,7 +24,7 @@ if (is_logged_in()) {
 }
 
 $errors = [];
-$email  = 'admin@northbridge.edu';   // prefilled for the classroom demo
+$email  = 'admin@northbridge.edu';   // prefilled for the demo
 $notice = '';
 
 // A flash message can arrive here, e.g. "Please sign in to open the admin area."
@@ -79,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <li>Search and filter the whole directory</li>
             </ul>
         </div>
-        <p class="login-brand-foot">Northbridge Academy &middot; CET214 Project 11</p>
+        <p class="login-brand-foot">Northbridge Academy &middot; Student Talent Directory</p>
     </section>
 
     <!-- Right panel: the actual login form (Bootstrap form controls) -->

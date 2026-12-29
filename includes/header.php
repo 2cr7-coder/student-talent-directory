@@ -1,7 +1,6 @@
 <?php
 /**
  * @file includes/header.php
- * @author Abdelrahman Atia
  * @part Opens the HTML document, loads the assets and prints the navbar and breadcrumbs.
  *
  * includes/header.php

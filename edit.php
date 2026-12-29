@@ -1,7 +1,6 @@
 <?php
 /**
  * @file edit.php
- * @author Ismail Walid
  * @part Updates an existing student record.
  *
  * edit.php - update an existing student (the "U" of CRUD)

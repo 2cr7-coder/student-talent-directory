@@ -1,5 +1,5 @@
 -- ===========================================================================
---  CET214 Web Programming - Project 11: Student Talent Directory
+--  Student Talent Directory
 --  sql/schema.sql
 --
 --  Creates the database, the six tables and the demo data.
