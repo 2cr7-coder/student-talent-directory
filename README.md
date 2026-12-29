@@ -8,6 +8,8 @@ The interface is Bootstrap 5 for layout and components, with Tailwind utilities 
 card and the skill tags, and plain JavaScript for validation, live search and the delete
 confirmation. The server is PHP 8 with PDO and prepared statements against MySQL.
 
+![The add-student form](docs/screenshots/04-add-student.png)
+
 ## What it does
 
 | Page | What happens there |
@@ -122,6 +124,7 @@ sql/schema.sql           tables, foreign keys, indexes, demo data
 assets/css/style.css     the theme on top of Bootstrap
 assets/js/app.js         validation, live search, auto-submitting filters, delete modal, counters
 assets/vendor/           Bootstrap 5.3 and Tailwind 3.4, saved locally
+docs/screenshots/        pictures of the finished pages
 index.php login.php logout.php profile.php
 add.php   edit.php  delete.php  skills.php  clubs.php
 ```
@@ -129,6 +132,15 @@ add.php   edit.php  delete.php  skills.php  clubs.php
 Bootstrap and Tailwind are loaded together: Tailwind's `preflight` is turned off so it does not
 strip Bootstrap's button and form styles, and `style.css` re-shows `.app-navbar .navbar-collapse`
 because both frameworks define `.collapse`.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Add student](docs/screenshots/04-add-student.png) | ![Validation](docs/screenshots/05-client-side-validation.png) |
+| **Add student**: skills and clubs ticked from the master lists, validated in the browser and again on the server | **Validation**: the browser blocks the submit and explains each field |
+| ![Student profile](docs/screenshots/03-student-profile.png) | ![Mobile](docs/screenshots/07-mobile-dashboard.png) |
+| **Student profile**: talent, approval state and bio on the Tailwind card | **Mobile (390 px)**: burger menu, stacked cards, no sideways scrolling |
 
 ## What it does not do
 
