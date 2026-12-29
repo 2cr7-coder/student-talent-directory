@@ -117,7 +117,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="demo-hint mt-4">
                 <strong>Demo account</strong><br>
-                admin@talentdirectory.test &nbsp;/&nbsp; demo1234
+                admin@talentdirectory.test &nbsp;/&nbsp; demo1234<br>
+                <span class="demo-note">Every student, skill and club in this demo is fictional.</span>
             </div>
         </div>
     </section>

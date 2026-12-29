@@ -21,6 +21,9 @@ declare(strict_types=1);
 const TALENT_STATUSES  = ['Pending', 'Approved', 'Rejected'];
 const STUDENT_STATUSES = ['Active', 'Probation', 'Review'];
 
+/** The year of study. A fixed list, so the class column stays sortable and clean. */
+const STUDY_YEARS = ['Year 1', 'Year 2', 'Year 3', 'Year 4'];
+
 /** Every skill in the master list, alphabetical. */
 function all_skills(): array
 {
@@ -126,7 +129,7 @@ function validate_student(array $input, ?int $ignoreId = null): array
     $values = [
         'full_name'     => trim((string) ($input['full_name'] ?? '')),
         'email'         => trim((string) ($input['email'] ?? '')),
-        'class_name'    => strtoupper(trim((string) ($input['class_name'] ?? ''))),
+        'class_name'    => trim((string) ($input['class_name'] ?? '')),
         'talent_title'  => trim((string) ($input['talent_title'] ?? '')),
         'talent_status' => (string) ($input['talent_status'] ?? 'Pending'),
         'gpa'           => trim((string) ($input['gpa'] ?? '')),
@@ -154,11 +157,11 @@ function validate_student(array $input, ?int $ignoreId = null): array
         $errors['email'] = 'Another student already uses this email.';
     }
 
-    // ---- class: a grade number, a dash and one capital letter (11-A)
+    // ---- class: one of the years of study, and nothing else
     if ($values['class_name'] === '') {
         $errors['class_name'] = 'Class is required.';
-    } elseif (!preg_match('/^(?:[1-9]|1[0-2])-[A-Z]$/', $values['class_name'])) {
-        $errors['class_name'] = 'Use the format 11-A (grade 1-12, dash, letter).';
+    } elseif (!in_array($values['class_name'], STUDY_YEARS, true)) {
+        $errors['class_name'] = 'Choose one of the years of study.';
     }
 
     // ---- talent title

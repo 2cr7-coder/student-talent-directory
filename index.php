@@ -261,7 +261,7 @@ require __DIR__ . '/includes/header.php';
                 <div class="input-group">
                     <span class="input-group-text bg-white"><?= icon('search') ?></span>
                     <input type="search" class="form-control" id="q" name="q" value="<?= e($search) ?>"
-                           placeholder="Name, email, class or talent" autocomplete="off" data-live-search>
+                           placeholder="Name, email, year or talent" autocomplete="off" data-live-search>
                 </div>
             </div>
             <div class="col-6 col-lg-3">
@@ -330,7 +330,7 @@ require __DIR__ . '/includes/header.php';
                         <?= $sortLink('full_name', 'Student') ?>
                     </th>
                     <th scope="col" <?= $sort === 'class_name' ? 'aria-sort="' . ($dir === 'asc' ? 'ascending' : 'descending') . '"' : '' ?>>
-                        <?= $sortLink('class_name', 'Class') ?>
+                        <?= $sortLink('class_name', 'Year') ?>
                     </th>
                     <th scope="col" <?= $sort === 'talent_status' ? 'aria-sort="' . ($dir === 'asc' ? 'ascending' : 'descending') . '"' : '' ?>>
                         <?= $sortLink('talent_status', 'Talent') ?>

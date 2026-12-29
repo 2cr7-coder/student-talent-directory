@@ -121,11 +121,13 @@ CREATE TABLE student_clubs (
 --  DEMO DATA
 -- ===========================================================================
 
+-- Every record below is invented: ten students, twelve skills, eight clubs and
+-- one administrator, for a university talent directory. Nothing here is a real person.
 -- Admin login:  admin@talentdirectory.test  /  demo1234
 -- The hash below was produced by password_hash('demo1234', PASSWORD_DEFAULT).
 -- To set your own password run:  php -r "echo password_hash('newpass', PASSWORD_DEFAULT);"
 INSERT INTO admins (full_name, email, password_hash) VALUES
-('Dr. Helen Marsh', 'admin@talentdirectory.test', '$2y$10$LAxNSBeHQnEmlTjzbnqbduwrK5vWxG7sF2p1l5qlwEQPGyWHajkdO');
+('Hala Mansour', 'admin@talentdirectory.test', '$2y$10$LAxNSBeHQnEmlTjzbnqbduwrK5vWxG7sF2p1l5qlwEQPGyWHajkdO');
 
 INSERT INTO skills (name, category) VALUES
 ('Music Performance', 'Arts'),
@@ -142,26 +144,26 @@ INSERT INTO skills (name, category) VALUES
 ('Chess',             'Academic');
 
 INSERT INTO clubs (name, description, meeting_day) VALUES
-('Music Club',     'Choir, orchestra and the end-of-term concert.',        'Monday'),
-('Debate Society', 'Weekly debates and the inter-school tournament.',       'Tuesday'),
-('Robotics Team',  'Builds and programmes robots for the regional league.', 'Wednesday'),
-('Art Society',    'Painting, drawing and the annual exhibition.',          'Thursday'),
-('Sports Council', 'Runs house matches and sports day.',                    'Sunday'),
-('Chess Club',     'Ladder games and coaching for beginners.',              'Monday'),
-('Drama Club',     'Two productions a year, open to all grades.',           'Tuesday'),
-('Science Club',   'Experiments, guest speakers and the science fair.',     'Wednesday');
+('Music Club',      'Choir, orchestra and the end-of-term concert.',        'Monday'),
+('Debate Society',  'Weekly debates and the inter-university tournament.',      'Tuesday'),
+('Robotics Team',   'Builds and programmes robots for the regional league.',    'Wednesday'),
+('Art Society',     'Painting, drawing and the annual exhibition.',             'Thursday'),
+('Sports Council',  'Runs hall matches and the campus sports day.',             'Sunday'),
+('Chess Club',      'Ladder games and coaching for beginners.',                 'Monday'),
+('Drama Club',      'Two productions a year, open to every year group.',        'Tuesday'),
+('Science Club',    'Experiments, guest speakers and the science fair.',        'Wednesday');
 
 INSERT INTO students (full_name, email, class_name, talent_title, talent_status, gpa, status, bio) VALUES
-('Amira Hassan',  'amira.hassan@talentdirectory.test',  '11-A', 'Music Performance', 'Approved', 3.80, 'Active',    'Grade 11 student and lead pianist of the school orchestra. Performed at the winter concert two years running.'),
-('Omar Farouk',   'omar.farouk@talentdirectory.test',   '10-B', 'Football',          'Approved', 3.20, 'Active',    'Centre-back for the under-16 team and captain of the house side. Also helps coach the grade 9 players.'),
-('Layla Mansour', 'layla.mansour@talentdirectory.test', '12-A', 'Debate',            'Approved', 3.90, 'Active',    'Captain of the debate society and regional runner-up last season. Interested in law after school.'),
-('Youssef Adel',  'youssef.adel@talentdirectory.test',  '11-C', 'Robotics',          'Pending',  2.70, 'Probation', 'Programmed the gripper arm on the school robot. On an academic support plan this term.'),
-('Nour El-Din',   'nour.eldin@talentdirectory.test',    '9-A',  'Painting',          'Approved', 3.50, 'Active',    'Works mostly in acrylics. Two pieces selected for the end-of-year exhibition.'),
-('Karim Salem',   'karim.salem@talentdirectory.test',   '10-A', 'Swimming',          'Approved', 3.10, 'Active',    'Freestyle sprinter on the swim team, personal best 28.4 seconds for 50 m.'),
-('Salma Ibrahim', 'salma.ibrahim@talentdirectory.test', '12-B', 'Piano',             'Approved', 3.70, 'Active',    'Grade 7 piano and accompanist for the choir. Studies music theory after school.'),
-('Hany Mostafa',  'hany.mostafa@talentdirectory.test',  '9-C',  'Chess',             'Pending',  2.90, 'Review',    'Plays board one for the junior team. Grades being reviewed with the year head.'),
-('Farida Kamal',  'farida.kamal@talentdirectory.test',  '12-A', 'Public Speaking',   'Approved', 3.60, 'Active',    'Hosts the school assembly and won the grade 12 speaking prize.'),
-('Ziad Fathy',    'ziad.fathy@talentdirectory.test',    '10-C', 'Coding',            'Pending',  3.00, 'Active',    'Built the timetable app the student council uses. Learning PHP and MySQL this term.');
+('Amira Hassan',  'amira.hassan@talentdirectory.test',  'Year 2', 'Music Performance', 'Approved', 3.80, 'Active',    'Second-year student and lead pianist of the university orchestra. Played the winter concert two years running.'),
+('Omar Farouk',   'omar.farouk@talentdirectory.test',   'Year 1', 'Football',          'Approved', 3.20, 'Active',    'Centre-back for the university second team and captain of the hall side. Also coaches the first-year players.'),
+('Layla Mansour', 'layla.mansour@talentdirectory.test', 'Year 3', 'Debate',            'Approved', 3.90, 'Active',    'Chair of the debating society and regional runner-up last season. Reading for a law degree.'),
+('Youssef Adel',  'youssef.adel@talentdirectory.test',  'Year 2', 'Robotics',          'Pending',  2.70, 'Probation', 'Programmed the gripper arm on the robotics lab demo cell. On an academic support plan this term.'),
+('Nour El-Din',   'nour.eldin@talentdirectory.test',    'Year 1', 'Painting',          'Approved', 3.50, 'Active',    'Works mostly in acrylics. Two pieces selected for the end-of-year show.'),
+('Karim Salem',   'karim.salem@talentdirectory.test',   'Year 1', 'Swimming',          'Approved', 3.10, 'Active',    'Freestyle sprinter on the university swim team, personal best 28.4 seconds for 50 m.'),
+('Salma Ibrahim', 'salma.ibrahim@talentdirectory.test', 'Year 3', 'Piano',             'Approved', 3.70, 'Active',    'ABRSM Grade 7 piano and accompanist for the university choir. Studies music theory alongside her degree.'),
+('Hany Mostafa',  'hany.mostafa@talentdirectory.test',  'Year 1', 'Chess',             'Pending',  2.90, 'Review',    'Plays board one for the junior team. Marks being reviewed with his tutor.'),
+('Farida Kamal',  'farida.kamal@talentdirectory.test',  'Year 3', 'Public Speaking',   'Approved', 3.60, 'Active',    'Hosts the student union open days and won the third-year speaking prize.'),
+('Ziad Fathy',    'ziad.fathy@talentdirectory.test',    'Year 2', 'Coding',            'Pending',  3.00, 'Active',    'Built the timetable app the student union uses. Learning PHP and MySQL this term.');
 
 -- Skills per student (student_id, skill_id)
 INSERT INTO student_skills (student_id, skill_id) VALUES

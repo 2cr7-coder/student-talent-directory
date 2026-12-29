@@ -97,7 +97,8 @@ admins                     students 1 ----- N student_skills N ----- 1 skills
   database and not only by PHP.
 - Indexes on `full_name`, `class_name`, `status` and `talent_status` keep the filters fast.
 
-The demo data is fictional: ten students, twelve skills, eight clubs and one administrator.
+The demo data is fictional: ten students, twelve skills, eight clubs and one administrator,
+and every page says so in a strip under the navbar.
 
 ## Security
 

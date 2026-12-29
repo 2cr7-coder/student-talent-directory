@@ -66,12 +66,17 @@
                         </div>
 
                         <div class="col-6 col-md-4">
-                            <label for="class_name" class="form-label">Class <span class="req">*</span></label>
-                            <input type="text" class="<?= field_class($errors, 'class_name') ?>" id="class_name"
-                                   name="class_name" value="<?= e(old($values, 'class_name')) ?>"
-                                   placeholder="11-A" pattern="^(?:[1-9]|1[0-2])-[A-Z]$" maxlength="5" required>
+                            <label for="class_name" class="form-label">Year <span class="req">*</span></label>
+                            <select class="form-select<?= isset($errors['class_name']) ? ' is-invalid' : '' ?>"
+                                    id="class_name" name="class_name" required>
+                                <?php foreach (STUDY_YEARS as $year): ?>
+                                    <option value="<?= e($year) ?>" <?= old($values, 'class_name', 'Year 1') === $year ? 'selected' : '' ?>>
+                                        <?= e($year) ?>
+                                    </option>
+                                <?php endforeach; ?>
+                            </select>
                             <div class="invalid-feedback">
-                                <?= e($errors['class_name'] ?? 'Use the format 11-A (grade 1-12, dash, capital letter).') ?>
+                                <?= e($errors['class_name'] ?? 'Choose one of the years of study.') ?>
                             </div>
                         </div>
 

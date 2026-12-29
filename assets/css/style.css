@@ -558,3 +558,20 @@ textarea:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* The demo strip under the navbar: this build holds invented records, and every
+   page says so. Muted, not alarming. */
+.demo-strip {
+    background-color: #fdf6ec;
+    border-bottom: 1px solid #f0dcc2;
+    color: #7a3a0a;
+    font-size: 0.8rem;
+    padding: 0.4rem 0;
+    text-align: center;
+}
+.demo-note {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    color: #7a3a0a;
+}

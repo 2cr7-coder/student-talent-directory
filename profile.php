@@ -91,7 +91,7 @@ require __DIR__ . '/includes/header.php';
                             <?= e($student['full_name']) ?>
                         </h1>
                         <p class="mt-1 text-sm text-slate-500">
-                            Class <span class="font-medium text-slate-700"><?= e($student['class_name']) ?></span>
+                            Year <span class="font-medium text-slate-700"><?= e($student['class_name']) ?></span>
                             <span class="mx-1 text-slate-300">&middot;</span>
                             <a class="text-slate-600 underline decoration-slate-300 underline-offset-2 hover:text-orange-700"
                                href="mailto:<?= e($student['email']) ?>"><?= e($student['email']) ?></a>

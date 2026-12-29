@@ -142,6 +142,13 @@ function initials(string $name): string
     </div>
 </nav>
 
+<!-- Every record in this build is invented. Say so on every page, not only at sign-in. -->
+<div class="demo-strip" role="note">
+    <div class="container-xxl">
+        Demo data: every student, skill and club in this directory is fictional.
+    </div>
+</div>
+
 <main id="main-content" class="container-xxl py-4">
     <?php foreach (flashes() as $flash): ?>
         <?php
