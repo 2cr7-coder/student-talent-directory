@@ -1,7 +1,6 @@
 <?php
 /**
  * @file includes/student_form.php
- * @author Youssef Hazem
  * @part The add/edit student form, shared by add.php and edit.php.
  *
  * includes/student_form.php

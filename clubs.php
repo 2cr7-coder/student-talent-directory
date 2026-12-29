@@ -1,7 +1,6 @@
 <?php
 /**
  * @file clubs.php
- * @author Ismail Walid
  * @part Manages the master list of clubs.
  *
  * clubs.php - manage the master list of clubs

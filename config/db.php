@@ -1,7 +1,6 @@
 <?php
 /**
  * @file config/db.php
- * @author Ahmed Nader
  * @part MySQL connection settings and the shared PDO connection.
  *
  * config/db.php
@@ -11,20 +10,23 @@
  * Every page calls db() and gets the same PDO connection back (the static
  * variable keeps it cached for the rest of the request).
  *
- * SETUP: change the four constants below to match your XAMPP install.
- * XAMPP's default MySQL user is "root" with an empty password.
+ * SETUP: with XAMPP the defaults below are already correct. With docker
+ * compose the values arrive as environment variables instead.
  * ---------------------------------------------------------------------------
  */
 
 declare(strict_types=1);
 
 // ---- 1. Connection settings -----------------------------------------------
-const DB_HOST    = '127.0.0.1';        // XAMPP runs MySQL on the same machine
-const DB_PORT    = 3306;               // XAMPP default MySQL port
-const DB_NAME    = 'northbridge_talent';
-const DB_USER    = 'root';
-const DB_PASS    = '';                 // XAMPP default: no password
-const DB_CHARSET = 'utf8mb4';          // full Unicode, needed for Arabic names
+// The defaults match a default XAMPP install, so the file works as it is.
+// docker-compose passes the same names as environment variables, which is how
+// the same code runs in both places without editing anything.
+define('DB_HOST',    getenv('DB_HOST') ?: '127.0.0.1');
+define('DB_PORT',    (int) (getenv('DB_PORT') ?: 3306));
+define('DB_NAME',    getenv('DB_NAME') ?: 'northbridge_talent');
+define('DB_USER',    getenv('DB_USER') ?: 'root');
+define('DB_PASS',    getenv('DB_PASS') ?: '');
+define('DB_CHARSET', 'utf8mb4');       // full Unicode, needed for Arabic names
 
 // Set to false before publishing the project to a real server.
 const APP_DEBUG  = true;

@@ -2,7 +2,6 @@
    assets/css/style.css
    --------------------------------------------------------------------------
    @file assets/css/style.css
-   @author Abdelrahman Atia
    @part The project theme: colours, typography and small Bootstrap adjustments.
 
    The project's own theme, loaded after Bootstrap.
@@ -11,7 +10,7 @@
    file only sets the Northbridge colours, the typography and a few small
    adjustments so the pages look like one product instead of a Bootstrap demo.
 
-   Colours (kept from the team's original front-end):
+   Colours:
      navy   #262b33   navbar
      orange #c75b12   accent, buttons, active links
      page   #f5f5f4   background

@@ -1,7 +1,6 @@
 <?php
 /**
  * @file includes/students.php
- * @author Ahmed Nader
  * @part All student SQL queries and the server-side validation rules.
  *
  * includes/students.php
